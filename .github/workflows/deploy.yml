@@ -37,7 +37,7 @@ jobs:
     steps:
       - name: AWS 자격 증명(OIDC)
         # 자격 증명을 다루는 액션이라 태그 대신 커밋 SHA로 고정한다(v6.3.0)
-        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd
+        uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5
         with:
           role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
           aws-region: ${{ env.AWS_REGION }}
